@@ -1,0 +1,1 @@
+My libft made at 42 school, passed the tripouille and libft-warmachine testers as well as moulinette. Definitely not perfect but works just fine :)
